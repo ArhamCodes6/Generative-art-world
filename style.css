@@ -1,0 +1,14 @@
+/* Center canvas and give clean background */
+body {
+  margin: 0;
+  background-color: #0e0e10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+canvas {
+  border-radius: 8px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+}
